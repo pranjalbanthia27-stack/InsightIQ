@@ -302,10 +302,12 @@ Core development and local testing completed. Public deployment is pending.
 ![Machine Learning Studio](screenshots/06_ml_studio.png)
 
 ### 7. Hybrid AI Assistant — LLM Mode
-![AI Assistant](screenshots/07_ai_assistant.png)
+
+![AI Assistant](screenshots/08_ai_assistant.png)
 
 ### 8. SQL Workspace
-![SQL Workspace](screenshots/08_sql_workspace.png)
+
+![SQL Workspace](screenshots/07_sql_workspace.png)
 
 ---
 
