@@ -279,5 +279,34 @@ Optional LLM processing communicates with an external AI provider. Users should 
 Core development and local testing completed. Public deployment is pending.
 
 ---
+---
+
+## Application Screenshots
+
+### 1. InsightIQ Home Page
+![Home Page](screenshots/01_home.png)
+
+### 2. Dataset Overview
+![Dataset Overview](screenshots/02_overview.png)
+
+### 3. Smart Data Cleaning
+![Data Cleaning](screenshots/03_cleaning.png)
+
+### 4. Data Profiling
+![Data Profiling](screenshots/04_profiling.png)
+
+### 5. Interactive Data Analytics
+![Data Analytics](screenshots/05_analytics.png)
+
+### 6. Machine Learning Studio
+![Machine Learning Studio](screenshots/06_ml_studio.png)
+
+### 7. Hybrid AI Assistant — LLM Mode
+![AI Assistant](screenshots/07_ai_assistant.png)
+
+### 8. SQL Workspace
+![SQL Workspace](screenshots/08_sql_workspace.png)
+
+---
 
 **InsightIQ — Transform Data Into Intelligence.**
