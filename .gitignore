@@ -1,0 +1,50 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Backup files
+*backup*.py
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private datasets
+data/database/
+data/documents/
+data/processed/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Unnecessary root files
+/20
+/upper
+
+# Private datasets by default
+*.csv
+*.xlsx
+
+# Approved sample datasets
+!data/sample_dirty.csv
+!data/advanced_dirty.csv
