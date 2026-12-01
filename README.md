@@ -1,4 +1,14 @@
 # InsightIQ
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](https://insightiq-studio.streamlit.app)
+![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
+![Tests](https://img.shields.io/badge/Tests-188%20Passed-success?style=for-the-badge)
+
+## Live Application
+
+Explore InsightIQ Studio:
+
+https://insightiq-studio.streamlit.app
+
 
 ### Intelligent Data Cleaning, Analytics, Machine Learning & Hybrid AI Platform
 
